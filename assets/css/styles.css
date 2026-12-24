@@ -403,7 +403,7 @@ h3 { font-size: 1.2rem; }
   .button { width: 100%; }
   .section-heading { display: block; }
   .rug-grid { grid-template-columns: 1fr; }
-  .all-rugs-page .all-rugs-by-size .rug-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .all-rugs-page .all-rugs-by-size .rug-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .map-wrap, .map-wrap iframe { min-height: 360px; }
 }
 @media (prefers-reduced-motion: reduce) {
