@@ -229,6 +229,8 @@ h3 { font-size: 1.2rem; }
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 240px));
   gap: 16px;
 }
+.all-rugs-page .all-rugs-by-size .rug-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.all-rugs-page .all-rugs-by-size .rug-tile img { aspect-ratio: 4 / 3; object-fit: cover; }
 .rug-tile { position: relative; margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .rug-zoom-hint { position: absolute; z-index: 1; top: 10px; right: 10px; padding: 6px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.92); color: var(--ink); font-size: 0.75rem; font-weight: 700; pointer-events: none; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16); }
 .rug-tile img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; cursor: zoom-in; transition: transform 220ms ease, filter 220ms ease; }
@@ -360,6 +362,7 @@ h3 { font-size: 1.2rem; }
 @media (max-width: 900px) {
   .category-grid, .footer-inner, .split-band, .category-hero, .story-hero, .contact-layout { grid-template-columns: 1fr; }
   .rug-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 240px)); }
+  .all-rugs-page .all-rugs-by-size .rug-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .category-card { min-height: 300px; }
 }
 @media (max-width: 760px) {
@@ -400,6 +403,7 @@ h3 { font-size: 1.2rem; }
   .button { width: 100%; }
   .section-heading { display: block; }
   .rug-grid { grid-template-columns: 1fr; }
+  .all-rugs-page .all-rugs-by-size .rug-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .map-wrap, .map-wrap iframe { min-height: 360px; }
 }
 @media (prefers-reduced-motion: reduce) {
